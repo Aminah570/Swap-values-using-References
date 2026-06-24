@@ -1,0 +1,8 @@
+void swap( int &a, int&b
+/* Declare two variables a and b as reference variables */) {
+    // code here
+    int temp=a;
+    a=b;
+    b=temp;
+    
+}
